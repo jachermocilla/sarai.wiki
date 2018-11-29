@@ -1,3 +1,5 @@
+(from Monina)
+
 1. Install meteor (https://www.meteor.com/install). Latest version will do. It will automatically use the correct (older version) for the project
 
 2. Fork the repo (https://github.com/project-sarai/sarai)
